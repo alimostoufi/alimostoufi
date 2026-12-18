@@ -24,4 +24,4 @@ SwiftUI · CoreML · Vision · AVFoundation
 **[ENO](https://eno.fm)** — brain-sensing EEG headphones. As CTO I built the generative audio engine, closed-loop binaural audio driven by real-time EEG.
 React · Unity · real-time signal processing
 
-Happy to walk through any of it live. [LinkedIn](https://linkedin.com/in/drmoto)
+[LinkedIn](https://linkedin.com/in/drmoto)
