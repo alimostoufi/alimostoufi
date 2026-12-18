@@ -6,10 +6,7 @@ Co-founder of Moonshot LA. Chief Product & Innovation Officer, California Divisi
 
 Most of my code is private. Here's what it has become.
 
-#### Products
-
-**[Orbital](https://orbital.la)** — AI relationship agent. Multi-tenant SaaS with 70+ agent tools and multi-tier Claude routing. Solo build.
-Next.js · TypeScript · Postgres · Drizzle
+#### Product
 
 **[ENO](https://eno.fm)** — brain-sensing EEG headphones. As CTO I built the generative audio engine, closed-loop binaural audio driven by real-time EEG.
 React · Unity · real-time signal processing
@@ -17,6 +14,9 @@ React · Unity · real-time signal processing
 #### Experiments
 
 I run constant experiments to find out what AI can really do. Each one is a complete product, app to backend, built end to end.
+
+**[Orbital](https://orbital.la)** — AI relationship agent. Multi-tenant SaaS with 70+ agent tools and multi-tier Claude routing. Solo build.
+Next.js · TypeScript · Postgres · Drizzle
 
 **[Reason](https://reason.love)** — a guided thinking tool that turns a tangled problem into one clear question, mind-mapped. Comes with Reason Walk, an iPhone app you talk to while walking: always-open mic, on-device transcription, natural interruptions.
 React · Three.js · Swift · SpeechAnalyzer
