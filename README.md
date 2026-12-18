@@ -6,7 +6,10 @@ Co-founder of Moonshot LA. Chief Product & Innovation Officer, California Divisi
 
 Most of my code is private. Here's what it has become.
 
-#### Product
+#### Products
+
+**[Viewpointsystem](https://viewpointsystem.com)** — eye-tracking smart glasses. As Chief Product & Innovation Officer, California Division, I run VPS Lab, leading the next generation of the product across hardware, software and AI.
+Eye-tracking · spatial AI · hardware to cloud
 
 **[ENO](https://eno.fm)** — brain-sensing EEG headphones. As CTO I built the generative audio engine, closed-loop binaural audio driven by real-time EEG.
 React · Unity · real-time signal processing
