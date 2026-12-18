@@ -18,10 +18,10 @@ SwiftUI · watchOS · Hono · Postgres · Firebase
 **[MichiGo](https://michigo.app)** — what's worth your time, right here, right now. A hand-curated city map plus a private journal of everywhere you've been.
 SwiftUI · Node · Postgres · React admin
 
-**CameraDes** — iOS video capture that auto-edits multi-clip events into stories with on-device ML. ~88K lines of Swift.
+**[CameraDes](https://camerades.app)** — iOS video capture that auto-edits multi-clip events into stories with on-device ML. ~88K lines of Swift.
 SwiftUI · CoreML · Vision · AVFoundation
 
-**ENO (Enophone)** — brain-sensing EEG headphones. As CTO I built the generative audio engine, closed-loop binaural audio driven by real-time EEG.
+**[ENO](https://eno.fm)** — brain-sensing EEG headphones. As CTO I built the generative audio engine, closed-loop binaural audio driven by real-time EEG.
 React · Unity · real-time signal processing
 
 Happy to walk through any of it live. [LinkedIn](https://linkedin.com/in/drmoto)
